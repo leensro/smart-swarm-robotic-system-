@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>swarm_exploration</name>
+  <version>0.1.0</version>
+  <description>Map merging and frontier detection for the two-robot search and rescue swarm</description>
+  <maintainer email="you@example.com">student</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>tf2_ros_py</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>swarm_mapping</exec_depend>
+  <exec_depend>swarm_comm</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

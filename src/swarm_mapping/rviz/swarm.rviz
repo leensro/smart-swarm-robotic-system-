@@ -1,0 +1,76 @@
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: true
+      Value: true
+    - Class: rviz_default_plugins/Map
+      Name: Map robot1
+      Enabled: true
+      Value: true
+      Alpha: 0.9
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /robot1/map
+    - Class: rviz_default_plugins/Map
+      Name: Map robot2
+      Enabled: false
+      Value: false
+      Alpha: 0.9
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /robot2/map
+    - Class: rviz_default_plugins/LaserScan
+      Name: Scan robot1
+      Enabled: true
+      Value: true
+      Size (m): 0.05
+      Style: Points
+      Color: 255; 0; 0
+      Color Transformer: FlatColor
+      Topic:
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Value: /robot1/scan
+    - Class: rviz_default_plugins/LaserScan
+      Name: Scan robot2
+      Enabled: true
+      Value: true
+      Size (m): 0.05
+      Style: Points
+      Color: 0; 170; 0
+      Color Transformer: FlatColor
+      Topic:
+        Depth: 5
+        History Policy: Keep Last
+        Reliability Policy: Best Effort
+        Value: /robot2/scan
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Value: true
+      Marker Scale: 0.5
+  Global Options:
+    Fixed Frame: map
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrthographic
+      Name: Current View
+      Scale: 35
+      X: 0
+      Y: 0
+      Invert Z Axis: false
+    Saved: ~

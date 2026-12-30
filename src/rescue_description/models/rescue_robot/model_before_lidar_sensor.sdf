@@ -1,0 +1,274 @@
+
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <model name="rescue_robot">
+
+    <!-- Main Chassis -->
+    <link name="base_link">
+
+      <pose>0 0 0.045 0 0 0</pose>
+
+      <inertial>
+        <mass>0.15</mass>
+        <inertia>
+          <ixx>0.00015625</ixx>
+          <iyy>0.00020875</iyy>
+          <izz>0.000305</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+      <collision name="base_collision">
+        <geometry>
+          <box>
+            <size>0.12 0.10 0.05</size>
+          </box>
+        </geometry>
+      </collision>
+
+      <visual name="base_visual">
+        <geometry>
+          <box>
+            <size>0.12 0.10 0.05</size>
+          </box>
+        </geometry>
+        <material>
+          <ambient>0.25 0.30 0.35 1</ambient>
+          <diffuse>0.25 0.30 0.35 1</diffuse>
+        </material>
+      </visual>
+
+    </link>
+
+
+    <!-- Right Drive Wheel -->
+    <link name="right_wheel">
+
+      <pose>0 -0.065 0.015 1.5708 0 0</pose>
+
+      <inertial>
+        <mass>0.02</mass>
+        <inertia>
+          <ixx>0.000001291667</ixx>
+          <iyy>0.000001291667</iyy>
+          <izz>0.00000225</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+      <collision name="right_wheel_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.015</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+      </collision>
+
+      <visual name="right_wheel_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.015</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.08 0.08 0.08 1</ambient>
+          <diffuse>0.08 0.08 0.08 1</diffuse>
+        </material>
+      </visual>
+
+    </link>
+
+
+    <!-- Right Wheel Joint -->
+    <joint name="right_wheel_joint" type="revolute">
+
+      <pose relative_to="base_link">
+        0 -0.065 -0.03 0 0 0
+      </pose>
+
+      <parent>base_link</parent>
+      <child>right_wheel</child>
+
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-1e16</lower>
+          <upper>1e16</upper>
+          <effort>2</effort>
+          <velocity>20</velocity>
+        </limit>
+      </axis>
+
+    </joint>
+
+
+    <!-- Left Drive Wheel -->
+    <link name="left_wheel">
+
+      <pose>0 0.065 0.015 1.5708 0 0</pose>
+
+      <inertial>
+        <mass>0.02</mass>
+        <inertia>
+          <ixx>0.000001291667</ixx>
+          <iyy>0.000001291667</iyy>
+          <izz>0.00000225</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+      <collision name="left_wheel_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.015</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+      </collision>
+
+      <visual name="left_wheel_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.015</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.08 0.08 0.08 1</ambient>
+          <diffuse>0.08 0.08 0.08 1</diffuse>
+        </material>
+      </visual>
+
+    </link>
+
+
+    <!-- Left Wheel Joint -->
+    <joint name="left_wheel_joint" type="revolute">
+
+      <pose relative_to="base_link">
+        0 0.065 -0.03 0 0 0
+      </pose>
+
+      <parent>base_link</parent>
+      <child>left_wheel</child>
+
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-1e16</lower>
+          <upper>1e16</upper>
+          <effort>2</effort>
+          <velocity>20</velocity>
+        </limit>
+      </axis>
+
+    </joint>
+
+
+    <!-- Rear Ball Caster -->
+    <link name="caster_wheel">
+
+      <pose>-0.045 0 0.015 0 0 0</pose>
+
+      <inertial>
+        <mass>0.01</mass>
+        <inertia>
+          <ixx>0.0000009</ixx>
+          <iyy>0.0000009</iyy>
+          <izz>0.0000009</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+      <collision name="caster_wheel_collision">
+        <geometry>
+          <sphere>
+            <radius>0.015</radius>
+          </sphere>
+        </geometry>
+      </collision>
+
+      <visual name="caster_wheel_visual">
+        <geometry>
+          <sphere>
+            <radius>0.015</radius>
+          </sphere>
+        </geometry>
+        <material>
+          <ambient>0.35 0.35 0.35 1</ambient>
+          <diffuse>0.35 0.35 0.35 1</diffuse>
+        </material>
+      </visual>
+
+    </link>
+
+
+    <!-- Rear Caster Joint -->
+    <joint name="caster_joint" type="fixed">
+
+      <pose relative_to="base_link">
+        -0.045 0 -0.03 0 0 0
+      </pose>
+
+      <parent>base_link</parent>
+      <child>caster_wheel</child>
+
+    </joint>
+
+    <!-- LiDAR Sensor Body -->
+    <link name="lidar_link">
+      <pose>0 0 0.075 0 0 0</pose>
+
+      <inertial>
+        <mass>0.02</mass>
+        <inertia>
+          <ixx>0.000001</ixx>
+          <iyy>0.000001</iyy>
+          <izz>0.000001</izz>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyz>0</iyz>
+        </inertia>
+      </inertial>
+
+      <visual name="lidar_visual">
+        <geometry>
+          <cylinder>
+            <radius>0.01</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+        <material>
+          <ambient>0.15 0.15 0.15 1</ambient>
+          <diffuse>0.25 0.25 0.25 1</diffuse>
+        </material>
+      </visual>
+
+      <collision name="lidar_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.01</radius>
+            <length>0.01</length>
+          </cylinder>
+        </geometry>
+      </collision>
+    </link>
+
+    <!-- Fixed Joint -->
+    <joint name="lidar_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>lidar_link</child>
+    </joint>
+
+  </model>
+</sdf>
