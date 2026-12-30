@@ -6,15 +6,15 @@
 
 ## الملفات الأساسية
 
-| الملف | المحتوى |
-|---|---|
-| [Smart_Swarm_Project_Report.pdf](Smart_Swarm_Project_Report.pdf) | **التقرير النهائي** |
-| [Smart_Swarm_Seminar_2.pdf](Smart_Swarm_Seminar_2.pdf) | **عرض السيمنار الثاني** |
-| [تقرير فصلي 1_.pdf](<تقرير فصلي 1_.pdf>) | التقرير القديم |
-| [Smart Swarm Robotic System (4)_compressed.pdf](<Smart Swarm Robotic System (4)_compressed.pdf>) | العرض القديم |
-| [src](src) | كود المشروع |
-| [Research_Papers](Research_Papers) | الأوراق البحثية |
-| [our_project](our_project) | ملفات التخطيط وتوصيف المشروع |
+| المجلد | الملف | المحتوى |
+|---|---|---|
+| **Seminar_2** | [Smart_Swarm_Project_Report.pdf](Seminar_2/Smart_Swarm_Project_Report.pdf) | **التقرير الجديد** |
+| **Seminar_2** | [Smart_Swarm_Seminar_2.pdf](Seminar_2/Smart_Swarm_Seminar_2.pdf) | **العرض الجديد** |
+| **Seminar_1** | [تقرير فصلي 1_.pdf](<Seminar_1/تقرير فصلي 1_.pdf>) | التقرير القديم |
+| **Seminar_1** | [Smart Swarm Robotic System (4)_compressed.pdf](<Seminar_1/Smart Swarm Robotic System (4)_compressed.pdf>) | العرض القديم |
+| [src](src) | | كود المشروع |
+| [Research_Papers](Research_Papers) | | الأوراق البحثية |
+| [our_project](our_project) | | ملفات التخطيط وتوصيف المشروع |
 
 ## حزم الكود
 
